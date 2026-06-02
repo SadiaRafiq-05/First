@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "AStarApp",
+    "name": "Shortest Path Finder",
     "slug": "AStarApp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.sadia.shotestpathfinder"
     },
     "web": {
       "output": "static",
@@ -39,6 +40,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "42804b98-685e-4e38-9190-f7210ad20faf"
+      }
     }
   }
 }
